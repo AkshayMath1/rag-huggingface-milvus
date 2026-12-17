@@ -1,0 +1,18 @@
+# Versions used for the saved run (Python 3.11, Windows 11, NVIDIA RTX 3050 6 GB).
+# torch: for GPU support install the CUDA build first, e.g.
+#   pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cu124
+torch==2.6.0
+transformers==5.9.0
+accelerate==1.13.0
+sentence-transformers==5.5.1
+datasets==5.0.0
+pymilvus==3.0.4
+milvus-lite==3.2.2
+opik==2.4.2
+litellm==1.105.7
+python-dotenv
+pandas==3.0.3
+numpy==2.4.6
+tqdm==4.67.3
+ipykernel==7.2.0
+ipywidgets==8.1.8
